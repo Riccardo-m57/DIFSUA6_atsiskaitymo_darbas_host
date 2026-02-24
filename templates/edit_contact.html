@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Redaguoti kontaktą{% endblock %}
+
+{% block content %}
+<h1>Redaguoti kontaktą</h1>
+
+<form method="post" class="form-card">
+    <label>Vardas</label>
+    <input type="text" name="vardas" value="{{ one_contact_row.vardas }}" required>
+
+    <label>Telefonas</label>
+    <input type="text" name="telefonas" value="{{ one_contact_row.telefonas }}" required>
+
+    <label>Email</label>
+    <input type="text" name="el_pastas" value="{{ one_contact_row.el_pastas }}">
+
+    <button type="submit">Atnaujinti</button>
+</form>
+
+<a class="btn-add" href="/">← Atgal</a>
+{% endblock %}

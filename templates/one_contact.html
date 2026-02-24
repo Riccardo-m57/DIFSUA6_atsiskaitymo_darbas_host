@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}Kontaktas{% endblock %}
+
+{% block content %}
+<h1>Kontakto informacija</h1>
+
+<div class="card">
+    <p><b>ID:</b> {{ one_contact_row.id }}</p>
+    <p><b>Vardas:</b> {{ one_contact_row.vardas }}</p>
+    <p><b>Telefonas:</b> {{ one_contact_row.telefonas }}</p>
+    <p><b>Email:</b> {{ one_contact_row.el_pastas }}</p>
+    <p><b>Įvedimo data:</b> {{ one_contact_row.ivedimo_data }}</p>
+</div>
+
+<h2>Pastabos</h2>
+
+{% if one_contact_row.pastabos %}
+<table class="contact-table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Tipas</th>
+            <th>Tekstas</th>
+        </tr>
+    </thead>
+    <tbody>
+    {% for p in one_contact_row.pastabos %}
+        <tr>
+            <td>{{ p.id }}</td>
+            <td>{{ p.tipas }}</td>
+            <td>{{ p.tekstas }}</td>
+        </tr>
+    {% endfor %}
+    </tbody>
+</table>
+{% else %}
+<p>Pastabų dar nėra.</p>
+{% endif %}
+
+<h2>Pridėti pastabą</h2>
+
+<form method="post" class="form-card">
+    <label>Tipas</label>
+    <input type="text" name="tipas" placeholder="Pvz: Skambutis / Email / Pastaba" required>
+
+    <label>Tekstas</label>
+    <input type="text" name="tekstas" placeholder="Įrašyk pastabą..." required>
+
+    <button type="submit">Pridėti</button>
+</form>
+
+<a class="btn-add" href="/">← Atgal į sąrašą</a>
+{% endblock %}

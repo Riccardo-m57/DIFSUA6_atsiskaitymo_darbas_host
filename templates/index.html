@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Kontaktų knygelė{% endblock %}
+
+{% block content %}
+<h1>Kontaktų knygelė</h1>
+
+<form method="get" class="search-form">
+    <input type="text" name="paieska" placeholder="Ieškoti pagal vardą" value="{{ request.args.get('paieska','') }}">
+    <button type="submit">Ieškoti</button>
+</form>
+
+<a href="/new" class="btn-add">+ Pridėti naują kontaktą</a>
+
+<table class="contact-table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Vardas, pavarde </th>
+            <th>Telefonas</th>
+            <th>Email</th>
+            <th>Veiksmai</th>
+        </tr>
+    </thead>
+    <tbody>
+    {% for row in all_rows %}
+        <tr>
+            <td>{{ row.id }}</td>
+            <td>
+                <a class="name-link" href="/kontaktai/{{ row.id }}">{{ row.vardas }}</a>
+            </td>
+            <td>{{ row.telefonas }}</td>
+            <td>{{ row.el_pastas }}</td>
+            <td class="actions">
+                <a class="btn-edit" href="/kontaktai/update/{{ row.id }}">Redaguoti</a>
+
+                <form action="/kontaktai/delete/{{ row.id }}" method="post">
+                    <button class="btn-delete" type="submit">Ištrinti</button>
+                </form>
+
+                <a class="btn-view" href="/kontaktai/{{ row.id }}">Peržiūra</a>
+            </td>
+        </tr>
+    {% endfor %}
+    </tbody>
+</table>
+
+{% endblock %}

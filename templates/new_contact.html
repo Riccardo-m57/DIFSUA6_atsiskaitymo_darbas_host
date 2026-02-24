@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Naujas kontaktas{% endblock %}
+
+{% block content %}
+<h1>Naujas kontaktas</h1>
+
+<form method="post" class="form-card">
+    <label>Vardas</label>
+    <input type="text" name="vardas" required>
+
+    <label>Telefonas</label>
+    <input type="text" name="telefonas" required>
+
+    <label>Email</label>
+    <input type="text" name="el_pastas">
+
+    <button type="submit">Išsaugoti</button>
+</form>
+
+<a class="btn-add" href="/">← Atgal</a>
+{% endblock %}

@@ -1,0 +1,199 @@
+/* ===== Global ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* ===== Title ===== */
+h1 {
+    font-size: 34px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #4fc3f7;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+h2 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* ===== Cards ===== */
+.card {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* ===== Search form ===== */
+.search-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-form input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+.search-form button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: #4fc3f7;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search-form button:hover {
+    background-color: #29b6f6;
+}
+
+/* ===== Tables ===== */
+.contact-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.contact-table th {
+    background-color: #1e88e5;
+    padding: 12px;
+    text-align: left;
+}
+
+.contact-table td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact-table tr:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* ===== Links ===== */
+.name-link {
+    color: #4fc3f7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.name-link:hover {
+    text-decoration: underline;
+}
+
+/* ===== Buttons ===== */
+.btn-add {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 10px 15px;
+    background-color: #66bb6a;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-add:hover {
+    background-color: #43a047;
+}
+
+.btn-edit {
+    background-color: #ffa726;
+    padding: 6px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.btn-edit:hover {
+    background-color: #fb8c00;
+}
+
+.btn-delete {
+    background-color: #ef5350;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+}
+
+.btn-delete:hover {
+    background-color: #e53935;
+}
+
+.btn-view {
+    background-color: #26c6da;
+    padding: 6px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.btn-view:hover {
+    background-color: #00acc1;
+}
+
+/* ===== Actions column ===== */
+.actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.actions form {
+    margin: 0;
+}
+
+/* ===== Forms ===== */
+.form-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.12);
+    padding: 16px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.form-card input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+.form-card button {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: #4fc3f7;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.form-card button:hover {
+    background-color: #29b6f6;
+}
